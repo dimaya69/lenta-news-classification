@@ -1,0 +1,16 @@
+data/*
+!data/.gitkeep
+!data/README.md
+*.bz2
+*.csv.gz
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+runs/
+wandb/
