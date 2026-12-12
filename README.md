@@ -4,9 +4,7 @@
 
 ## Данные
 
-- Источник: [Lenta.Ru News Dataset](https://github.com/yutkin/Lenta.Ru-News-Dataset).
-- (Сколько рубрик выбрано, сколько текстов взято, чем это обосновано.)
-- Данные в репозиторий не включены, инструкция по скачиванию в `data/README.md`.
+- Данные в репозиторий не включены. Скачать архив (около 337 МБ): https://github.com/yutkin/Lenta.Ru-News-Dataset/releases/download/v1.1/lenta-ru-news.csv.bz2, распаковать и положить как `data/lenta-ru-news.csv` (папку `data/` нужно создать).
 
 ## Структура
 
